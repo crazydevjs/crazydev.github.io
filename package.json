@@ -1,0 +1,37 @@
+{
+  "name": "deepak-mishra-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "knowledge": "tsx scripts/build-knowledge.mts",
+    "knowledge:github": "tsx scripts/sync-github.mts",
+    "knowledge:linkedin": "tsx scripts/import-linkedin.mts",
+    "ingest": "tsx scripts/ingest.mts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "@orama/orama": "^3.1.18",
+    "chromadb": "^3.5.0",
+    "lucide-react": "^1.86.0",
+    "motion": "^14.14.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "unpdf": "^2.2.3"
+  }
+}

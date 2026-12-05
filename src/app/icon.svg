@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a78f0"/>
+      <stop offset="0.5" stop-color="#22357f"/>
+      <stop offset="1" stop-color="#0b1233"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c7d5ff"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <path d="M0 16A16 16 0 0 1 16 0h32a16 16 0 0 1 16 16v14H0z" fill="url(#shine)"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="15.5" fill="none" stroke="#ffffff" stroke-opacity="0.24"/>
+  <path fill="url(#ink)" fill-rule="evenodd" d="M10 18h10.5C27.4 18 32 23.2 32 32s-4.6 14-11.5 14H10V18zm6 6v16h4c3.6 0 5.8-3 5.8-8s-2.2-8-5.8-8h-4zM35 46V18h6.2L46 31.4 50.8 18H57v28h-5.6V30.2l-3.3 9.1h-4.2l-3.3-9.1V46H35z"/>
+</svg>
